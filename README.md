@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=220&section=header&text=Shams%20Akbar&fontSize=56&fontColor=0f172a&desc=Technical%20Support%20Engineer&descSize=22&descAlignY=68&animation=twinkling" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=220&section=header&text=Shams%20Akbar&fontSize=56&fontColor=0f172a&desc=Pentester&descSize=22&descAlignY=68&animation=twinkling" width="100%" alt="header" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7DD3FC&center=true&vCenter=true&width=640&lines=Technical+Support+Engineer;Ethical+Hacking+%26+Network+Security;Kali+Linux+%7C+Nmap+%7C+Wireshark+%7C+Burp+Suite;Google+Cybersecurity+Certificate+on+Coursera;Open+to+work" alt="Typing SVG" />
