@@ -22,7 +22,7 @@
 
 ```typescript
 const shams = {
-  title: "Technical Support Engineer",
+  title: "Pentester",
   stack: [
     "Kali Linux", "Nmap", "Wireshark", "Burp Suite",
     "Metasploit", "Splunk", "Nessus", "Python"
